@@ -1,0 +1,53 @@
+# --- Terraform ---
+infra/**/.terraform/
+infra/**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# --- Secrets and credentials ---
+.env
+.env.*
+*kubeconfig*
+*.pem
+*.key
+id_rsa*
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Node (if any tooling needs it) ---
+node_modules/
+
+# --- LaTeX build artifacts ---
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.glo
+*.gls
+*.glg
+*.ist
+*.acn
+*.acr
+*.alg
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Office lock files ---
+.~lock.*#
